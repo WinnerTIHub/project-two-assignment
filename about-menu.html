@@ -1,21 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About & Menu | Ember & Oak</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="central.css">
 </head>
+
 <body>
   <!-- ================= header ========== -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html" aria-label="Ember and Oak home"><span class="brand-mark">✦</span><span class="brand-name">EMBER <span>&amp;</span> OAK<small>RESTAURANT</small></span></a>
+      <a class="brand" href="index.html" aria-label="Ember and Oak home"><span class="brand-mark">✦</span><span
+          class="brand-name">EMBER <span>&amp;</span> OAK<small>RESTAURANT</small></span></a>
       <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav class="main-nav"><a href="index.html">Home</a><a class="active" href="about-menu.html">About</a><a href="#menu">Menu</a><a href="contact.html">Contact</a><a class="btn btn-small" href="contact.html#reservation">Reserve a Table <span>↗</span></a></nav>
+      <nav class="main-nav"><a href="index.html">Home</a><a class="active" href="about-menu.html">About</a><a
+          href="#menu">Menu</a><a href="contact.html">Contact</a><a class="btn btn-small"
+          href="contact.html#reservation">Reserve a Table <span>↗</span></a></nav>
     </div>
   </header>
 
@@ -23,43 +30,201 @@
   <!-- ================= page hero ========== -->
   <main>
     <section class="page-hero about-hero">
-      <!-- Replace with a chef-at-work or kitchen image. -->
-      <div class="page-hero-photo" style="background-image:url('https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1800&q=85')"></div><div class="page-hero-shade"></div>
-      <div class="container page-hero-content"><p class="eyebrow">Our story &amp; kitchen</p><h1>About <span>Ember &amp; Oak</span></h1><p>Our passion. Your pleasure.</p></div>
-    </section>
-
-
-  <!-- ================= restaurant story ========== -->
-    <section class="story-section section-dark">
-      <div class="container story-grid">
-        <div class="story-image-wrap"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="The warm and inviting Ember and Oak dining room"><span class="image-label">Good food, good company.</span></div>
-        <div class="story-copy"><p class="eyebrow">Welcome to our table</p><h2>Where good food<br>brings people <span>together.</span></h2><p>Ember &amp; Oak was imagined as a place for people to feel comfortable, eat well and enjoy each other's company. Whether you're meeting friends, sharing a family meal or taking a little time for yourself, there's always a seat at our table.</p><p>Our kitchen takes inspiration from familiar favourites and gives them a little extra care—from fresh preparation and balanced flavours to the finishing touches that make a dish memorable.</p><p>We want every visit to feel easy, welcoming and worth repeating.</p></div>
+      <div class="page-hero-photo"
+        style="background-image:url('https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1800&q=85')">
+      </div>
+      <div class="page-hero-shade"></div>
+      <div class="container page-hero-content">
+        <p class="eyebrow">Our story &amp; kitchen</p>
+        <h1>About <span>Ember &amp; Oak</span></h1>
+        <p>Our passion. Your pleasure.</p>
       </div>
     </section>
 
 
-  <!-- ================= values ========== -->
-    <section class="values-section section-black"><div class="container values-grid"><article><span class="value-icon">♨</span><h3>Our Mission</h3><p>Serve delicious food and create a welcoming place where people can reconnect.</p></article><article><span class="value-icon">◇</span><h3>Our Vision</h3><p>Become a favourite neighbourhood dining spot known for flavour, warmth and care.</p></article><article><span class="value-icon">♡</span><h3>Our Values</h3><p>Quality, hospitality, consistency, creativity and respect for every guest.</p></article></div></section>
+    <!-- ================= restaurant story ========== -->
+    <section class="story-section section-dark">
+      <div class="container story-grid">
+        <div class="story-image-wrap"><img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85"
+            alt="The warm and inviting Ember and Oak dining room"><span class="image-label">Good food, good
+            company.</span></div>
+        <div class="story-copy">
+          <p class="eyebrow">Welcome to our table</p>
+          <h2>Where good food<br>brings people <span>together.</span></h2>
+          <p>Ember &amp; Oak was imagined as a place for people to feel comfortable, eat well and enjoy each other's
+            company. Whether you're meeting friends, sharing a family meal or taking a little time for yourself, there's
+            always a seat at our table.</p>
+          <p>Our kitchen takes inspiration from familiar favourites and gives them a little extra care—from fresh
+            preparation and balanced flavours to the finishing touches that make a dish memorable.</p>
+          <p>We want every visit to feel easy, welcoming and worth repeating.</p>
+        </div>
+      </div>
+    </section>
 
 
-  <!-- ================= menu ========== -->
-    <section class="menu-section section-dark" id="menu"><div class="container"><div class="section-heading centered"><p class="eyebrow">Fresh from our kitchen</p><h2>Take a look <span>at the menu.</span></h2><p>Comforting classics and house favourites, made to be enjoyed.</p></div>
-      <div class="menu-category"><h3><span>01</span> Starters</h3><div class="menu-list"><article class="menu-item"><div><h4>Oak Garden Salad</h4><p>Seasonal greens, tomato, cucumber, house dressing</p></div><strong>UGX 18,000</strong></article><article class="menu-item"><div><h4>Crispy Chicken Bites</h4><p>Golden chicken pieces with a tangy dip</p></div><strong>UGX 24,000</strong></article><article class="menu-item"><div><h4>Garlic Bread</h4><p>Toasted bread, garlic butter, fresh herbs</p></div><strong>UGX 12,000</strong></article></div></div>
-      <div class="menu-category"><h3><span>02</span> Main Course</h3><div class="menu-list"><article class="menu-item"><div><h4>Grilled Ribeye Steak</h4><p>Grilled to order, herb butter and roasted vegetables</p></div><strong>UGX 48,000</strong></article><article class="menu-item"><div><h4>Creamy Alfredo Pasta</h4><p>Pasta tossed in a creamy parmesan sauce</p></div><strong>UGX 32,000</strong></article><article class="menu-item"><div><h4>Oak Special Pizza</h4><p>House toppings, mozzarella and tomato base</p></div><strong>UGX 36,000</strong></article><article class="menu-item"><div><h4>Oak House Burger</h4><p>Beef patty, cheese, crisp lettuce and house sauce</p></div><strong>UGX 30,000</strong></article></div></div>
-      <div class="menu-category"><h3><span>03</span> Desserts</h3><div class="menu-list"><article class="menu-item"><div><h4>Chocolate Lava Cake</h4><p>Warm chocolate cake with a soft centre</p></div><strong>UGX 18,000</strong></article><article class="menu-item"><div><h4>Vanilla Cheesecake</h4><p>Classic cheesecake with seasonal fruit</p></div><strong>UGX 16,000</strong></article></div></div>
-      <div class="menu-category"><h3><span>04</span> Drinks</h3><div class="menu-list"><article class="menu-item"><div><h4>Fresh Lemonade</h4><p>Fresh lemon, mint and a little sweetness</p></div><strong>UGX 10,000</strong></article><article class="menu-item"><div><h4>House Iced Tea</h4><p>Chilled tea, citrus and seasonal notes</p></div><strong>UGX 9,000</strong></article><article class="menu-item"><div><h4>Fresh Juice</h4><p>Ask about today's fruit selection</p></div><strong>UGX 12,000</strong></article></div></div>
-    </div></section>
+    <!-- ================= values ========== -->
+    <section class="values-section section-black">
+      <div class="container values-grid">
+        <article><span class="value-icon">♨</span>
+          <h3>Our Mission</h3>
+          <p>Serve delicious food and create a welcoming place where people can reconnect.</p>
+        </article>
+        <article><span class="value-icon">◇</span>
+          <h3>Our Vision</h3>
+          <p>Become a favourite neighbourhood dining spot known for flavour, warmth and care.</p>
+        </article>
+        <article><span class="value-icon">♡</span>
+          <h3>Our Values</h3>
+          <p>Quality, hospitality, consistency, creativity and respect for every guest.</p>
+        </article>
+      </div>
+    </section>
 
 
-  <!-- ================= menu photo strip ========== -->
-    <section class="menu-photo-strip"><div class="menu-photo" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85')"></div><div class="menu-photo" style="background-image:url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=85')"></div><div class="menu-photo" style="background-image:url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=85')"></div></section>
+    <!-- ================= menu ========== -->
+    <section class="menu-section section-dark" id="menu">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">Fresh from our kitchen</p>
+          <h2>Take a look <span>at the menu.</span></h2>
+          <p>Comforting classics and house favourites, made to be enjoyed.</p>
+        </div>
+        <div class="menu-category">
+          <h3><span>01</span> Starters</h3>
+          <div class="menu-list">
+            <article class="menu-item">
+              <div>
+                <h4>Oak Garden Salad</h4>
+                <p>Seasonal greens, tomato, cucumber, house dressing</p>
+              </div><strong>UGX 18,000</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h4>Crispy Chicken Bites</h4>
+                <p>Golden chicken pieces with a tangy dip</p>
+              </div><strong>UGX 24,000</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h4>Garlic Bread</h4>
+                <p>Toasted bread, garlic butter, fresh herbs</p>
+              </div><strong>UGX 12,000</strong>
+            </article>
+          </div>
+        </div>
+        <div class="menu-category">
+          <h3><span>02</span> Main Course</h3>
+          <div class="menu-list">
+            <article class="menu-item">
+              <div>
+                <h4>Grilled Ribeye Steak</h4>
+                <p>Grilled to order, herb butter and roasted vegetables</p>
+              </div><strong>UGX 48,000</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h4>Creamy Alfredo Pasta</h4>
+                <p>Pasta tossed in a creamy parmesan sauce</p>
+              </div><strong>UGX 32,000</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h4>Oak Special Pizza</h4>
+                <p>House toppings, mozzarella and tomato base</p>
+              </div><strong>UGX 36,000</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h4>Oak House Burger</h4>
+                <p>Beef patty, cheese, crisp lettuce and house sauce</p>
+              </div><strong>UGX 30,000</strong>
+            </article>
+          </div>
+        </div>
+        <div class="menu-category">
+          <h3><span>03</span> Desserts</h3>
+          <div class="menu-list">
+            <article class="menu-item">
+              <div>
+                <h4>Chocolate Lava Cake</h4>
+                <p>Warm chocolate cake with a soft centre</p>
+              </div><strong>UGX 18,000</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h4>Vanilla Cheesecake</h4>
+                <p>Classic cheesecake with seasonal fruit</p>
+              </div><strong>UGX 16,000</strong>
+            </article>
+          </div>
+        </div>
+        <div class="menu-category">
+          <h3><span>04</span> Drinks</h3>
+          <div class="menu-list">
+            <article class="menu-item">
+              <div>
+                <h4>Fresh Lemonade</h4>
+                <p>Fresh lemon, mint and a little sweetness</p>
+              </div><strong>UGX 10,000</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h4>House Iced Tea</h4>
+                <p>Chilled tea, citrus and seasonal notes</p>
+              </div><strong>UGX 9,000</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h4>Fresh Juice</h4>
+                <p>Ask about today's fruit selection</p>
+              </div><strong>UGX 12,000</strong>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <section class="cta-strip section-black"><div class="container cta-strip-inner"><div><p class="eyebrow">Come hungry. Leave happy.</p><h2>We'll save you <span>a seat.</span></h2></div><a class="btn" href="contact.html#reservation">Book a table <span>↗</span></a></div></section>
+
+    <!-- ================= menu photo strip ========== -->
+    <section class="menu-photo-strip">
+      <div class="menu-photo"
+        style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85')">
+      </div>
+      <div class="menu-photo"
+        style="background-image:url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=85')">
+      </div>
+      <div class="menu-photo"
+        style="background-image:url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=85')">
+      </div>
+    </section>
+
+    <section class="cta-strip section-black">
+      <div class="container cta-strip-inner">
+        <div>
+          <p class="eyebrow">Come hungry. Leave happy.</p>
+          <h2>We'll save you <span>a seat.</span></h2>
+        </div><a class="btn" href="contact.html#reservation">Book a table <span>↗</span></a>
+      </div>
+    </section>
   </main>
 
 
   <!-- ================= footer ========== -->
-  <footer class="site-footer"><div class="container footer-top"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span class="brand-name">EMBER <span>&amp;</span> OAK<small>RESTAURANT</small></span></a><p class="footer-tagline">Good Food. Great Vibes.</p><div class="social-links"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="TikTok">TK</a></div></div><div class="container footer-bottom"><div class="footer-nav"><a href="index.html">Home</a><a href="about-menu.html">About</a><a href="#menu">Menu</a><a href="contact.html">Contact</a></div><p>© 2026 Ember &amp; Oak Restaurant. All rights reserved.</p></div></footer>
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span
+          class="brand-name">EMBER <span>&amp;</span> OAK<small>RESTAURANT</small></span></a>
+      <p class="footer-tagline">Good Food. Great Vibes.</p>
+      <div class="social-links"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a
+          href="#" aria-label="TikTok">TK</a></div>
+    </div>
+    <div class="container footer-bottom">
+      <div class="footer-nav"><a href="index.html">Home</a><a href="about-menu.html">About</a><a href="#menu">Menu</a><a
+          href="contact.html">Contact</a></div>
+      <p>© 2026 Ember &amp; Oak Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
   <script src="script.js"></script>
 </body>
+
 </html>
